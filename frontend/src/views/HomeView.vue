@@ -1,34 +1,25 @@
 <template>
-  <main class="bg-background text-text-primary">
-    <!-- Header/Navigation -->
+  <main class="overflow-hidden bg-background text-text-primary">
     <Header />
-    <!-- Hero Section with Profile -->
-    <section class="relative overflow-hidden bg-gradient-to-b from-surface to-background">
-      <Profile />
-    </section>
-
-    <!-- About Me Section -->
-    <section class="py-20 px-4 md:px-8">
-      <AboutMe />
-    </section>
-
-    <!-- Featured Projects Section -->
-    <section class="py-20 px-4 md:px-8 bg-surface">
-      <FeatureProjuect />
-    </section>
-
-    <!-- Skills Section -->
-    <section class="py-20 px-4 md:px-8">
-      <SkillSection />
-    </section>
+    <Profile />
+    <WhatIDo />
+    <AboutMe />
+    <Experience />
+    <FeatureProjuect />
+    <Education />
+    <TechStack />
+    <Footer />
   </main>
 </template>
 
 <script setup lang="ts">
-import Header from '@/components/Header.vue';
-import Profile from '@/components/Profile.vue';
-import AboutMe from '@/components/AboutMe.vue';
-import FeatureProjuect from '@/components/FeatureProjuect.vue';
-import SkillSection from '@/components/SkillSection.vue';
-// import Sidebar from '@/components/Sidebar.vue';
+import Header from '@/components/Header.vue'
+import Profile from '@/components/Profile.vue'
+import WhatIDo from '@/components/WhatIDo.vue'
+import AboutMe from '@/components/AboutMe.vue'
+import Experience from '@/components/Experience.vue'
+import FeatureProjuect from '@/components/FeatureProjuect.vue'
+import Education from '@/components/Education.vue'
+import TechStack from '@/components/TechStack.vue'
+import Footer from '@/components/Footer.vue'
 </script>

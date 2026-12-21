@@ -1,54 +1,31 @@
 <template>
-  <section id="about" class="max-w-6xl mx-auto">
-    <div class="space-y-12">
-      <!-- Section Header -->
-      <div class="space-y-4">
-        <p class="text-caption text-blue-500 font-semibold tracking-wide uppercase">About Me</p>
-        <h2 class="text-h2 font-bold text-text-primary">Crafting Digital Solutions</h2>
-        <div class="w-12 h-1 bg-blue-500 rounded-full"></div>
-      </div>
-
-      <!-- Content Grid -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-        <!-- Main Content -->
-        <div class="space-y-6">
-          <p class="text-body text-text-secondary leading-relaxed">
-            I'm a software engineering student passionate about building scalable, user-centric applications. My journey in tech has been driven by curiosity about how systems work internally and a desire to create meaningful solutions.
-          </p>
-          
-          <p class="text-body text-text-secondary leading-relaxed">
-            With experience in both frontend and backend development, I understand the full stack of web applications. I'm particularly interested in system architecture, database design, and the patterns that make applications efficient and maintainable.
-          </p>
-
-          <p class="text-body text-text-secondary leading-relaxed">
-            Beyond coding, I enjoy learning about networking, authentication systems, and exploring how modern backend technologies shape the applications we use daily.
-          </p>
+  <section id="about" class="border-y border-color-border bg-surface">
+    <div class="mx-auto grid max-w-[1400px] items-start gap-10 px-5 py-20 md:px-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16 lg:px-12 lg:py-24">
+      <figure class="mx-auto w-full max-w-[430px] lg:mx-0">
+        <div class="overflow-hidden rounded-sm border border-color-border bg-[#F4EFE6]">
+          <img
+            src="@/assets/images/e20221526.jpg"
+            alt="Portrait of Mengkong"
+            class="aspect-[4/5] w-full object-cover object-top"
+            width="413"
+            height="531"
+            loading="lazy"
+          >
         </div>
+        <figcaption class="mt-3 font-mono text-[11px] uppercase tracking-[0.12em] text-text-secondary">
+          Mengkong / ITC
+        </figcaption>
+      </figure>
 
-        <!-- Stats/Highlights -->
-        <div class="space-y-8">
-          <div class="p-6 bg-surface rounded-xl border border-color-border hover:border-blue-500/50 transition-all duration-300">
-            <div class="text-h2 font-bold text-blue-500">5+</div>
-            <p class="text-body text-text-secondary">Projects Completed</p>
-          </div>
-
-          <div class="p-6 bg-surface rounded-xl border border-color-border hover:border-blue-500/50 transition-all duration-300">
-            <div class="text-h2 font-bold text-blue-500">3+</div>
-            <p class="text-body text-text-secondary">Years in Development</p>
-          </div>
-
-          <div class="p-6 bg-surface rounded-xl border border-color-border hover:border-blue-500/50 transition-all duration-300">
-            <div class="text-h2 font-bold text-blue-500">15+</div>
-            <p class="text-body text-text-secondary">Technologies & Tools</p>
-          </div>
+      <div>
+        <p class="mb-4 font-mono text-xs font-semibold uppercase tracking-[0.16em] text-accent">About Me</p>
+        <h2 class="font-serif text-[42px] font-semibold leading-[1.12] tracking-[-0.025em] md:text-[46px]">A systems-minded developer.</h2>
+        <div class="mt-7 max-w-[620px] space-y-4 text-base leading-8 text-text-secondary md:text-lg">
+          <p class="font-serif text-[22px] leading-8 text-text-primary">I'm a developer and Information Technology student at the Institute of Technology of Cambodia (ITC).</p>
+          <p>I work on backend systems, data models, APIs, and the infrastructure used to deploy and operate them.</p>
+          <p>I enjoy understanding how software systems work behind the scenes, from API design and database modeling to deployment and system operations.</p>
         </div>
       </div>
     </div>
   </section>
 </template>
-
-<script setup lang="ts">
-</script>
-
-<style scoped>
-</style>

@@ -7,17 +7,15 @@ export default {
     theme: {
     extend: {
       fontFamily: {
-        sans: [
-          '-apple-system',
-          'BlinkMacSystemFont',
-          'Segoe UI',
-          'Roboto',
-          'sans-serif'
-        ]
+        sans: ['var(--font-sans)'],
+        serif: ['var(--font-serif)'],
+        mono: ['var(--font-mono)']
       },
       colors: {
         background:'var(--background)',
         surface:'var(--color-surface)',
+        accent: 'var(--color-primary)',
+        'soft-accent': 'var(--color-soft-accent)',
         text: {
           primary: 'var(--text-primary)',
           secondary: 'var(--text-secondary)',

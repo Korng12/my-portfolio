@@ -1,112 +1,139 @@
 <template>
-  <section id="projects" class="max-w-6xl mx-auto">
-    <div class="space-y-12">
-      <!-- Section Header -->
-      <div class="space-y-4">
-        <p class="text-caption text-blue-500 font-semibold tracking-wide uppercase">Featured Work</p>
-        <h2 class="text-h2 font-bold text-text-primary">Recent Projects</h2>
-        <div class="w-12 h-1 bg-blue-500 rounded-full"></div>
+  <section id="projects" class="border-y border-color-border bg-surface">
+    <div class="mx-auto max-w-[1400px] px-5 py-16 md:px-8 lg:px-12 lg:py-20">
+      <div class="mb-12 border-b border-color-border pb-8">
+        <p class="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-accent">Selected Work</p>
+        <h2 class="mt-3 font-serif text-[42px] font-semibold leading-[1.12] tracking-[-0.025em]">Featured Projects</h2>
       </div>
 
-      <!-- Projects Grid -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <!-- Project Card 1 -->
-        <div class="group bg-background border border-color-border rounded-xl overflow-hidden hover:border-blue-500/50 hover:shadow-xl transition-all duration-300">
-          <div class="h-48 bg-gradient-to-br from-blue-500/10 to-transparent flex items-center justify-center border-b border-color-border">
-            <svg class="w-24 h-24 text-blue-500 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.75 3H5.25A2.25 2.25 0 003 5.25v13.5A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V9.75M9 12h6m-6 4h6M9 8h6" />
-            </svg>
+      <article v-for="(project, index) in projects" :key="project.name"
+        :id="`project-${index + 1}`"
+        class="grid items-center gap-8 border-b border-color-border py-12 last:border-b-0 lg:grid-cols-2 lg:gap-12 lg:py-14">
+        <figure>
+          <div class="aspect-[16/10] overflow-hidden rounded-md border border-color-border bg-[#F4F1EB]">
+            <img :src="project.image" :alt="`${project.name} illustrative interface concept`"
+              class="h-full w-full object-cover" width="800" height="500">
           </div>
-          <div class="p-6 space-y-4">
-            <h3 class="text-h3 font-bold text-text-primary">Portfolio Website</h3>
-            <p class="text-body text-text-secondary">A modern, responsive portfolio built with Vue 3, TypeScript, and Tailwind CSS showcasing projects and skills.</p>
-            <div class="flex flex-wrap gap-2 pt-4">
-              <span class="px-3 py-1 bg-blue-500/10 text-blue-500 text-caption font-medium rounded-full">Vue 3</span>
-              <span class="px-3 py-1 bg-blue-500/10 text-blue-500 text-caption font-medium rounded-full">TypeScript</span>
-              <span class="px-3 py-1 bg-blue-500/10 text-blue-500 text-caption font-medium rounded-full">Tailwind</span>
-            </div>
-            <button class="w-full mt-4 px-4 py-2 bg-blue-500 text-white font-semibold rounded-lg hover:bg-blue-600 transition-all duration-300">
-              View Project
-            </button>
-          </div>
-        </div>
+          <figcaption class="mt-2 font-mono text-[0.62rem] uppercase tracking-[0.12em] text-text-tertiary">
+            Illustrative interface concept — not a product screenshot
+          </figcaption>
+        </figure>
 
-        <!-- Project Card 2 -->
-        <div class="group bg-background border border-color-border rounded-xl overflow-hidden hover:border-blue-500/50 hover:shadow-xl transition-all duration-300">
-          <div class="h-48 bg-gradient-to-br from-blue-500/10 to-transparent flex items-center justify-center border-b border-color-border">
-            <svg class="w-24 h-24 text-blue-500 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4" />
-            </svg>
+        <div>
+          <p class="mb-3 font-mono text-xs font-medium uppercase tracking-[0.16em] text-accent">
+            {{ String(index + 1).padStart(2, '0') }} — {{ project.name }}
+          </p>
+          <h3 class="font-serif text-[32px] font-semibold leading-[1.12] tracking-[-0.025em]">{{ project.name }}</h3>
+          <p class="mt-4 max-w-[580px] text-base leading-7 text-text-secondary">{{ project.description }}</p>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span v-for="technology in project.technologies" :key="technology.name"
+              class="inline-flex items-center gap-2 rounded-sm border border-color-border px-3 py-1.5 font-mono text-xs text-text-secondary">
+              <BrandIcon
+                v-if="technology.icon"
+                :icon="technology.icon"
+                :style="{ color: `#${technology.icon.hex}` }"
+              />
+              <span>{{ technology.name }}</span>
+            </span>
           </div>
-          <div class="p-6 space-y-4">
-            <h3 class="text-h3 font-bold text-text-primary">Database System</h3>
-            <p class="text-body text-text-secondary">A comprehensive database management system with optimized queries and schema design for handling large-scale data.</p>
-            <div class="flex flex-wrap gap-2 pt-4">
-              <span class="px-3 py-1 bg-blue-500/10 text-blue-500 text-caption font-medium rounded-full">SQL</span>
-              <span class="px-3 py-1 bg-blue-500/10 text-blue-500 text-caption font-medium rounded-full">Backend</span>
-              <span class="px-3 py-1 bg-blue-500/10 text-blue-500 text-caption font-medium rounded-full">Architecture</span>
-            </div>
-            <button class="w-full mt-4 px-4 py-2 bg-blue-500 text-white font-semibold rounded-lg hover:bg-blue-600 transition-all duration-300">
-              View Project
-            </button>
-          </div>
+          <ul class="mt-6 space-y-2 text-[0.95rem] text-text-secondary">
+            <li v-for="feature in project.features" :key="feature" class="flex gap-3">
+              <span class="mt-2 h-1 w-1 shrink-0 rounded-full bg-accent"></span>
+              <span>{{ feature }}</span>
+            </li>
+          </ul>
+          <a :href="`#project-${index + 1}`" class="project-link mt-7 inline-flex items-center gap-2 border-b border-text-primary pb-1 text-sm font-semibold"
+            :aria-label="`View ${project.name} project details`">
+            View Project
+            <span aria-hidden="true">→</span>
+          </a>
         </div>
-
-        <!-- Project Card 3 -->
-        <div class="group bg-background border border-color-border rounded-xl overflow-hidden hover:border-blue-500/50 hover:shadow-xl transition-all duration-300">
-          <div class="h-48 bg-gradient-to-br from-blue-500/10 to-transparent flex items-center justify-center border-b border-color-border">
-            <svg class="w-24 h-24 text-blue-500 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
-            </svg>
-          </div>
-          <div class="p-6 space-y-4">
-            <h3 class="text-h3 font-bold text-text-primary">Mobile Application</h3>
-            <p class="text-body text-text-secondary">Cross-platform mobile app featuring real-time synchronization and smooth user experience across devices.</p>
-            <div class="flex flex-wrap gap-2 pt-4">
-              <span class="px-3 py-1 bg-blue-500/10 text-blue-500 text-caption font-medium rounded-full">React Native</span>
-              <span class="px-3 py-1 bg-blue-500/10 text-blue-500 text-caption font-medium rounded-full">Mobile</span>
-              <span class="px-3 py-1 bg-blue-500/10 text-blue-500 text-caption font-medium rounded-full">API</span>
-            </div>
-            <button class="w-full mt-4 px-4 py-2 bg-blue-500 text-white font-semibold rounded-lg hover:bg-blue-600 transition-all duration-300">
-              View Project
-            </button>
-          </div>
-        </div>
-
-        <!-- Project Card 4 -->
-        <div class="group bg-background border border-color-border rounded-xl overflow-hidden hover:border-blue-500/50 hover:shadow-xl transition-all duration-300">
-          <div class="h-48 bg-gradient-to-br from-blue-500/10 to-transparent flex items-center justify-center border-b border-color-border">
-            <svg class="w-24 h-24 text-blue-500 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
-            </svg>
-          </div>
-          <div class="p-6 space-y-4">
-            <h3 class="text-h3 font-bold text-text-primary">Auth System</h3>
-            <p class="text-body text-text-secondary">Secure authentication system with JWT tokens, OAuth integration, and robust security measures.</p>
-            <div class="flex flex-wrap gap-2 pt-4">
-              <span class="px-3 py-1 bg-blue-500/10 text-blue-500 text-caption font-medium rounded-full">Security</span>
-              <span class="px-3 py-1 bg-blue-500/10 text-blue-500 text-caption font-medium rounded-full">Backend</span>
-              <span class="px-3 py-1 bg-blue-500/10 text-blue-500 text-caption font-medium rounded-full">JWT</span>
-            </div>
-            <button class="w-full mt-4 px-4 py-2 bg-blue-500 text-white font-semibold rounded-lg hover:bg-blue-600 transition-all duration-300">
-              View Project
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <!-- View All Button -->
-      <div class="flex justify-center pt-8">
-        <button class="px-8 py-3 bg-blue-500 text-white font-semibold rounded-lg hover:bg-blue-600 transition-all duration-300 transform hover:scale-105">
-          View All Projects
-        </button>
-      </div>
+      </article>
     </div>
   </section>
 </template>
 
 <script setup lang="ts">
+import {
+  siDocker,
+  siLivekit,
+  siNestjs,
+  siPostgresql,
+  siPrisma,
+  siReact,
+  siRedis,
+  siVuedotjs
+} from 'simple-icons'
+import BrandIcon from '@/components/BrandIcon.vue'
+import classroomCastPreview from '@/assets/illustrations/classroomcast-preview.svg'
+import hrManagementPreview from '@/assets/illustrations/hr-management-preview.svg'
+import jobPortalPreview from '@/assets/illustrations/job-portal-preview.svg'
+
+const projects = [
+  {
+    name: 'ClassroomCast',
+    image: classroomCastPreview,
+    description: 'A real-time classroom platform for live communication, class management, and interactive learning.',
+    technologies: [
+      { name: 'NestJS', icon: siNestjs },
+      { name: 'React', icon: siReact },
+      { name: 'LiveKit', icon: siLivekit },
+      { name: 'PostgreSQL', icon: siPostgresql },
+      { name: 'Redis', icon: siRedis },
+      { name: 'Docker', icon: siDocker }
+    ],
+    features: [
+      'Real-time communication using LiveKit and WebRTC.',
+      'Classroom and room management.',
+      'Recording and session history.',
+      'Backend API and authentication.',
+      'Containerized deployment.'
+    ]
+  },
+  {
+    name: 'HR Management System',
+    image: hrManagementPreview,
+    description: 'An HR management system focused on recruitment workflows, candidate management, and interview coordination.',
+    technologies: [
+      { name: 'NestJS', icon: siNestjs },
+      { name: 'React', icon: siReact },
+      { name: 'PostgreSQL', icon: siPostgresql },
+      { name: 'Prisma', icon: siPrisma },
+      { name: 'Docker', icon: siDocker }
+    ],
+    features: [
+      'Candidate and application management.',
+      'Interview scheduling.',
+      'Role-based access control.',
+      'Recruitment analytics.',
+      'Excel data export.'
+    ]
+  },
+  {
+    name: 'Job Portal',
+    image: jobPortalPreview,
+    description: 'A job matching platform connecting candidates and employers through job posting, applications, and recruitment workflows.',
+    technologies: [
+      { name: 'NestJS', icon: siNestjs },
+      { name: 'Vue.js', icon: siVuedotjs },
+      { name: 'PostgreSQL', icon: siPostgresql }
+    ],
+    features: [
+      'Job posting and management.',
+      'Candidate and employer management.',
+      'Application workflow.',
+      'Application status tracking.'
+    ]
+  }
+]
 </script>
 
 <style scoped>
+.project-link {
+  transition: color 160ms ease, border-color 160ms ease;
+}
+.project-link:hover {
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
 </style>

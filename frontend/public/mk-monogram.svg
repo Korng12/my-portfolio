@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Mengkong MK monogram</title>
+  <text
+    x="30"
+    y="45"
+    fill="#29251F"
+    font-family="Lora, Georgia, serif"
+    font-size="35"
+    font-weight="600"
+    letter-spacing="-2"
+    text-anchor="middle"
+  >MK</text>
+  <circle cx="53" cy="43" r="3" fill="#D65A28"/>
+</svg>
