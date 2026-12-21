@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title description">
+  <title id="title">ClassroomCast interface concept</title>
+  <desc id="description">Illustrative classroom dashboard concept with a live session, room navigation, and participant list.</desc>
+  <rect width="800" height="500" fill="#F4F1EB"/>
+  <rect width="800" height="40" fill="#FFFDF9"/>
+  <circle cx="22" cy="20" r="5" fill="#D65A28"/>
+  <circle cx="40" cy="20" r="5" fill="#D8C7B5"/>
+  <circle cx="58" cy="20" r="5" fill="#D8C7B5"/>
+  <rect x="76" y="14" width="148" height="12" rx="6" fill="#E9E3D9"/>
+  <rect y="40" width="170" height="460" fill="#FFFDF9"/>
+  <rect x="22" y="62" width="14" height="14" rx="3" fill="#D65A28"/>
+  <text x="46" y="74" fill="#29251F" font-family="Arial, sans-serif" font-size="16" font-weight="700">ClassroomCast</text>
+  <text x="22" y="120" fill="#9A948D" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">WORKSPACE</text>
+  <rect x="16" y="136" width="138" height="34" rx="5" fill="#F5EDE4"/>
+  <rect x="28" y="147" width="12" height="12" rx="2" fill="#D65A28"/>
+  <text x="50" y="159" fill="#4B3A32" font-family="Arial, sans-serif" font-size="12" font-weight="700">Live rooms</text>
+  <text x="50" y="198" fill="#625D56" font-family="Arial, sans-serif" font-size="12">My classes</text>
+  <text x="50" y="230" fill="#625D56" font-family="Arial, sans-serif" font-size="12">Recordings</text>
+  <text x="50" y="262" fill="#625D56" font-family="Arial, sans-serif" font-size="12">Schedule</text>
+  <rect x="190" y="58" width="572" height="58" rx="5" fill="#FFFDF9"/>
+  <text x="214" y="82" fill="#9A6B4E" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4">CLASSROOM / ROOM 04</text>
+  <text x="214" y="102" fill="#29251F" font-family="Arial, sans-serif" font-size="17" font-weight="700">Live classroom</text>
+  <rect x="668" y="74" width="72" height="25" rx="12" fill="#F5EDE4"/>
+  <circle cx="682" cy="86" r="4" fill="#D65A28"/>
+  <text x="693" y="90" fill="#9D4827" font-family="Arial, sans-serif" font-size="10" font-weight="700">LIVE</text>
+  <rect x="190" y="132" width="374" height="224" rx="5" fill="#4B3A32"/>
+  <rect x="210" y="152" width="334" height="184" rx="3" fill="#E8E1D7"/>
+  <rect x="228" y="171" width="116" height="10" rx="5" fill="#D65A28"/>
+  <rect x="228" y="194" width="250" height="8" rx="4" fill="#B7A58F"/>
+  <rect x="228" y="214" width="222" height="8" rx="4" fill="#B7A58F"/>
+  <rect x="228" y="250" width="94" height="58" rx="3" fill="#D6E0D3"/>
+  <rect x="338" y="250" width="94" height="58" rx="3" fill="#EBC98A"/>
+  <rect x="448" y="250" width="78" height="58" rx="3" fill="#D8C5A9"/>
+  <circle cx="247" cy="273" r="8" fill="#779071"/>
+  <circle cx="358" cy="273" r="8" fill="#B67A51"/>
+  <circle cx="468" cy="273" r="8" fill="#7B523A"/>
+  <rect x="582" y="132" width="180" height="224" rx="5" fill="#FFFDF9"/>
+  <text x="602" y="158" fill="#29251F" font-family="Arial, sans-serif" font-size="13" font-weight="700">Participants</text>
+  <text x="712" y="158" fill="#9A948D" font-family="Arial, sans-serif" font-size="10">18 online</text>
+  <circle cx="611" cy="190" r="12" fill="#EBC98A"/>
+  <text x="632" y="194" fill="#4B3A32" font-family="Arial, sans-serif" font-size="11">A. Morgan</text>
+  <circle cx="611" cy="226" r="12" fill="#D6E0D3"/>
+  <text x="632" y="230" fill="#4B3A32" font-family="Arial, sans-serif" font-size="11">J. Rivera</text>
+  <circle cx="611" cy="262" r="12" fill="#D8C5A9"/>
+  <text x="632" y="266" fill="#4B3A32" font-family="Arial, sans-serif" font-size="11">S. Chen</text>
+  <circle cx="611" cy="298" r="12" fill="#E6D6D1"/>
+  <text x="632" y="302" fill="#4B3A32" font-family="Arial, sans-serif" font-size="11">+ 15 more</text>
+  <rect x="190" y="374" width="572" height="82" rx="5" fill="#FFFDF9"/>
+  <text x="212" y="398" fill="#29251F" font-family="Arial, sans-serif" font-size="12" font-weight="700">Room controls</text>
+  <rect x="212" y="414" width="104" height="24" rx="4" fill="#F5EDE4"/>
+  <text x="232" y="430" fill="#625D56" font-family="Arial, sans-serif" font-size="10">Recording on</text>
+  <rect x="328" y="414" width="82" height="24" rx="4" fill="#F5EDE4"/>
+  <text x="350" y="430" fill="#625D56" font-family="Arial, sans-serif" font-size="10">Share</text>
+  <rect x="675" y="414" width="66" height="24" rx="4" fill="#D65A28"/>
+  <text x="692" y="430" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="10" font-weight="700">End room</text>
+</svg>

@@ -1,0 +1,1 @@
+import{_ as e,h as t,i as n,u as r}from"./index-BvgQfPFI.js";var i=r({__name:`MainLayout`,setup(r){return(r,i)=>{let a=e(`RouterView`);return t(),n(a)}}});export{i as default};
