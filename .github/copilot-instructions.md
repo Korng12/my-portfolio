@@ -21,8 +21,9 @@
 - `HomeView.vue` assembles the page from page-section components under `frontend/src/components/` in narrative order: header, hero/profile, capabilities, about, experience, featured projects, education, tech stack, and footer.
 - Components use Vue SFC `<script setup lang="ts">` composition with templates and occasional scoped styles.
 - Route components and layout components are lazy-loaded with dynamic `import()`.
-- Static visual assets are under `frontend/src/assets/`; import application assets through the `@` alias, as `Profile.vue` does for `hero.png`.
-- The reusable `BrandWordmark.vue` is used in the header and footer; the `MK` monogram SVG in `frontend/public/` is used for favicon and social-preview metadata.
+- Static visual assets are under `frontend/src/assets/`; import application assets through the `@` alias (e.g. `@/assets/images/e20221526.jpg` in `AboutMe.vue`).
+- The hero (`Profile.vue`) renders the animated SVG `ArchitectureDiagram.vue` instead of an image.
+- The reusable `BrandWordmark.vue` is used in the header and footer; `AvailabilityBadge.vue` ("Open to work") is used in the hero and footer; `BrandIcon.vue` renders `simple-icons` marks. The `MK` monogram SVG in `frontend/public/` is used for favicon and social-preview metadata.
 
 ## Conventions and configuration
 
@@ -30,12 +31,14 @@
 - Keep section-level UI in `frontend/src/components/` and route-level composition in `frontend/src/views/`.
 - The page is primarily a static, section-based portfolio. Navigation links target section IDs such as `#home`, `#about`, `#projects`, `#experience`, and `#contact`; preserve matching IDs when changing section names or structure.
 - Styling is Tailwind-first. Shared theme values are exposed as CSS custom properties in `frontend/src/assets/style/style.css` and connected to Tailwind theme keys in `frontend/tailwind.config.js`.
-- Use the existing semantic Tailwind color utilities rather than introducing ad hoc palette values:
-  - `bg-background`, `bg-surface`
-  - `bg-accent`, `bg-soft-accent`
-  - `text-text-primary`, `text-text-secondary`, `text-text-tertiary`, `text-text-inverse`, `text-accent`
+- The full styling reference is `docs/system_styling.md`. Use the existing semantic Tailwind color utilities rather than introducing ad hoc palette values or arbitrary hex classes:
+  - `bg-background`, `bg-surface`, `bg-soft-accent`
+  - `bg-accent`, `hover:bg-accent-hover`, `text-accent`
+  - `text-text-primary`, `text-text-secondary`, `text-text-tertiary`, `text-text-inverse`
   - `border-color-border`
-- The visual direction is warm editorial minimalism: warm cream background, white surfaces, charcoal text, restrained orange accent, serif display typography, and generous whitespace. Do not introduce gradients, glass effects, floating decorations, or dashboard-style cards.
+  - `text-status`, `bg-status`, `bg-status-soft` — reserved for the availability badge
+- In scoped CSS and SVG, reference the CSS custom properties (`var(--text-primary)` etc.) instead of hex values.
+- The visual direction is monochrome editorial minimalism: white background and surfaces, near-black (`#171717`) text and accent, neutral greys for secondary text and hairline borders, serif display typography, and generous whitespace. Green is used only for the availability status. Do not introduce gradients, glass effects, floating decorations, or dashboard-style cards.
 - Typography uses Lora for editorial headings and wordmarks, Inter for interface/body text, and IBM Plex Mono for labels and metadata. The Google Fonts stylesheet is loaded in `frontend/index.html`; these fonts must not be replaced with unrelated families.
 - Use `simple-icons` for recognizable technology/social brand marks and `@lucide/vue` for general interface icons; use a neutral Lucide icon when a brand mark is unavailable.
 - Global Tailwind entrypoint CSS is `frontend/src/style.css`; it imports the shared custom properties/style file before Tailwind layers.

@@ -1,16 +1,14 @@
 <template>
-  <section id="projects" class="border-y border-color-border bg-surface">
+  <section id="projects" class="border-t border-color-border bg-surface">
     <div class="mx-auto max-w-[1400px] px-5 py-16 md:px-8 lg:px-12 lg:py-20">
       <div class="mb-12 border-b border-color-border pb-8">
-        <p class="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-accent">Selected Work</p>
-        <h2 class="mt-3 font-serif text-[42px] font-semibold leading-[1.12] tracking-[-0.025em]">Featured Projects</h2>
+        <h2 class="font-serif text-[42px] font-semibold leading-[1.12] tracking-[-0.025em]">Projects</h2>
       </div>
 
-      <article v-for="(project, index) in projects" :key="project.name"
-        :id="`project-${index + 1}`"
+      <article v-for="project in projects" :key="project.name"
         class="grid items-center gap-8 border-b border-color-border py-12 last:border-b-0 lg:grid-cols-2 lg:gap-12 lg:py-14">
         <figure>
-          <div class="aspect-[16/10] overflow-hidden rounded-md border border-color-border bg-[#F4F1EB]">
+          <div class="aspect-[16/10] overflow-hidden rounded-md border border-color-border bg-background">
             <img :src="project.image" :alt="`${project.name} illustrative interface concept`"
               class="h-full w-full object-cover" width="800" height="500">
           </div>
@@ -20,19 +18,12 @@
         </figure>
 
         <div>
-          <p class="mb-3 font-mono text-xs font-medium uppercase tracking-[0.16em] text-accent">
-            {{ String(index + 1).padStart(2, '0') }} — {{ project.name }}
-          </p>
           <h3 class="font-serif text-[32px] font-semibold leading-[1.12] tracking-[-0.025em]">{{ project.name }}</h3>
           <p class="mt-4 max-w-[580px] text-base leading-7 text-text-secondary">{{ project.description }}</p>
           <div class="mt-5 flex flex-wrap gap-2">
             <span v-for="technology in project.technologies" :key="technology.name"
               class="inline-flex items-center gap-2 rounded-sm border border-color-border px-3 py-1.5 font-mono text-xs text-text-secondary">
-              <BrandIcon
-                v-if="technology.icon"
-                :icon="technology.icon"
-                :style="{ color: `#${technology.icon.hex}` }"
-              />
+              <BrandIcon v-if="technology.icon" :icon="technology.icon" />
               <span>{{ technology.name }}</span>
             </span>
           </div>
@@ -42,11 +33,6 @@
               <span>{{ feature }}</span>
             </li>
           </ul>
-          <a :href="`#project-${index + 1}`" class="project-link mt-7 inline-flex items-center gap-2 border-b border-text-primary pb-1 text-sm font-semibold"
-            :aria-label="`View ${project.name} project details`">
-            View Project
-            <span aria-hidden="true">→</span>
-          </a>
         </div>
       </article>
     </div>
@@ -127,13 +113,3 @@ const projects = [
   }
 ]
 </script>
-
-<style scoped>
-.project-link {
-  transition: color 160ms ease, border-color 160ms ease;
-}
-.project-link:hover {
-  color: var(--color-primary);
-  border-color: var(--color-primary);
-}
-</style>

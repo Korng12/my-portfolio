@@ -1,12 +1,14 @@
 <template>
-  <section id="experience" class="border-y border-color-border bg-surface">
+  <section id="experience" class="border-t border-color-border bg-surface">
     <div class="mx-auto max-w-[1400px] px-5 py-20 md:px-8 lg:px-12 lg:py-24">
       <div class="mb-10">
-        <p class="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-accent">Experience</p>
-        <h2 class="mt-3 font-serif text-[42px] font-semibold leading-[1.12] tracking-[-0.025em] md:text-[46px]">Where I've worked</h2>
+        <h2 class="font-serif text-[42px] font-semibold leading-[1.12] tracking-[-0.025em] md:text-[46px]">Experience</h2>
       </div>
 
-      <article class="grid gap-8 border-t border-color-border pt-8 lg:grid-cols-[0.9fr_1.25fr_auto] lg:gap-10">
+      <article class="relative grid gap-8 border-t border-color-border pt-8 pl-8 lg:grid-cols-[0.9fr_1.25fr_auto] lg:gap-10">
+        <span class="absolute bottom-0 left-[7px] top-10 w-0.5 bg-accent" aria-hidden="true"></span>
+        <span class="absolute left-0 top-8 h-4 w-4 rounded-full border-[3px] border-accent bg-surface" aria-hidden="true"></span>
+
         <div>
           <div class="flex items-start gap-4">
             <div class="grid h-14 w-14 shrink-0 place-items-center rounded-md border border-color-border bg-background text-accent" aria-hidden="true">
@@ -20,7 +22,7 @@
           <div class="mt-6 flex flex-wrap gap-2">
             <span v-for="technology in technologies" :key="technology.name"
               class="inline-flex items-center gap-2 rounded-sm border border-color-border bg-background px-3 py-1.5 font-mono text-[11px] text-text-secondary">
-              <BrandIcon v-if="technology.icon" :icon="technology.icon" :style="{ color: `#${technology.icon.hex}` }" />
+              <BrandIcon v-if="technology.icon" :icon="technology.icon" />
               <ShieldCheck v-else-if="technology.name === 'RBAC'" :size="16" :stroke-width="1.75" aria-hidden="true" />
               <FileSpreadsheet v-else-if="technology.name === 'ExcelJS'" :size="16" :stroke-width="1.75" aria-hidden="true" />
               <Workflow v-else :size="16" :stroke-width="1.75" aria-hidden="true" />
@@ -34,7 +36,7 @@
             <span>{{ item }}</span>
           </li>
         </ul>
-        <p class="font-mono text-xs uppercase tracking-[0.12em] text-text-secondary lg:text-right">July 2026 – October 2026</p>
+        <p class="text-sm text-text-secondary lg:text-right">July 2026 – October 2026</p>
       </article>
     </div>
   </section>

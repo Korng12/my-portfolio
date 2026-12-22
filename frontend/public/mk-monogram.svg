@@ -3,12 +3,12 @@
   <text
     x="30"
     y="45"
-    fill="#29251F"
+    fill="#171717"
     font-family="Lora, Georgia, serif"
     font-size="35"
     font-weight="600"
     letter-spacing="-2"
     text-anchor="middle"
   >MK</text>
-  <circle cx="53" cy="43" r="3" fill="#D65A28"/>
+  <circle cx="53" cy="43" r="3" fill="#171717"/>
 </svg>

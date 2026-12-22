@@ -1,5 +1,5 @@
 <template>
-  <header class="sticky top-0 z-50 border-b border-color-border/90 bg-background/95 backdrop-blur-md">
+  <header class="sticky top-0 z-50 border-b border-color-border bg-background">
     <nav class="relative z-10 mx-auto flex h-[76px] max-w-[1400px] items-center justify-between px-5 md:px-8 lg:px-12" aria-label="Primary navigation">
       <BrandWordmark @click="closeMenu" />
 
@@ -9,8 +9,6 @@
           :class="{ 'nav-link-active text-text-primary': activeSection === item.id }">
           {{ item.label }}
         </a>
-        <button type="button" class="rounded-md border border-text-primary px-5 py-2.5 text-[0.85rem] font-semibold transition-colors hover:bg-text-primary hover:text-white"
-          title="CV file is not available yet" @click="downloadCv">Download CV</button>
       </div>
 
       <button type="button" class="flex h-10 w-10 items-center justify-center lg:hidden" :aria-expanded="menuOpen"
@@ -24,9 +22,6 @@
       <div class="mx-auto flex max-w-[1400px] flex-col">
         <a v-for="item in navItems" :key="item.id" :href="`#${item.id}`" class="border-b border-color-border py-3.5 text-base"
           @click="closeMenu">{{ item.label }}</a>
-        <button type="button" class="mt-5 rounded-md bg-text-primary px-5 py-3 text-sm font-semibold text-white" @click="downloadCv">
-          Download CV
-        </button>
       </div>
     </div>
   </header>
@@ -67,11 +62,6 @@ onBeforeUnmount(() => observer?.disconnect())
 
 function closeMenu() {
   menuOpen.value = false
-}
-
-function downloadCv() {
-  closeMenu()
-  window.alert('The CV download will be available when a CV file is added.')
 }
 </script>
 

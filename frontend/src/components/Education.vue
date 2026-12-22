@@ -1,10 +1,10 @@
 <template>
-  <section id="education" class="border-y border-color-border bg-surface">
+  <section id="education" class="border-t border-color-border bg-surface">
     <div class="mx-auto max-w-[1400px] px-5 py-16 md:px-8 lg:px-12 lg:py-20">
       <div class="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
         <div>
-          <p class="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-accent">Education</p>
-          <p class="mt-4 font-mono text-sm uppercase tracking-[0.12em] text-text-secondary">2022–2027 (Expected)</p>
+          <h2 class="font-serif text-[42px] font-semibold leading-[1.12] tracking-[-0.025em]">Education</h2>
+          <p class="mt-4 text-base text-text-secondary">2022–2027 (expected)</p>
         </div>
 
         <div class="flex flex-col gap-4 sm:flex-row sm:gap-5">
@@ -25,9 +25,9 @@
             >
           </div>
           <div>
-            <h2 class="font-serif text-[32px] font-semibold leading-[1.12] tracking-[-0.025em] md:text-[40px]">
+            <h3 class="font-serif text-[28px] font-semibold leading-[1.15] tracking-[-0.025em] md:text-[32px]">
               Institute of Technology of Cambodia (ITC)
-            </h2>
+            </h3>
             <p class="mt-4 text-lg text-text-primary">Department of Information and Communication Engineering</p>
             <p class="mt-2 text-base text-text-secondary">Fifth-year student</p>
             <p class="mt-2 text-base text-text-secondary">Expected final defense · July 2027</p>
@@ -36,7 +36,7 @@
       </div>
 
       <div class="mt-12 border-t border-color-border pt-8">
-        <h3 class="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-accent">Languages</h3>
+        <h3 class="font-serif text-2xl font-semibold">Languages</h3>
         <div class="mt-5 grid gap-6 sm:grid-cols-2">
           <div class="flex items-baseline justify-between border-b border-color-border pb-3">
             <span class="font-serif text-xl font-semibold">Khmer</span>
