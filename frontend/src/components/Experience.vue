@@ -16,7 +16,8 @@
             </div>
             <div>
               <h3 class="font-serif text-[30px] font-semibold leading-[1.12] tracking-[-0.025em]">Full-Stack Developer Intern</h3>
-              <p class="mt-2 text-lg font-medium text-accent">Ancle Hai (Restaurant)</p>
+              <p class="mt-2 text-lg font-medium text-accent">Ancle Hai</p>
+              <p class="mt-1 text-sm text-text-secondary">HR Management System — Recruitment Platform</p>
             </div>
           </div>
           <div class="mt-6 flex flex-wrap gap-2">
@@ -24,7 +25,7 @@
               class="inline-flex items-center gap-2 rounded-sm border border-color-border bg-background px-3 py-1.5 font-mono text-[11px] text-text-secondary">
               <BrandIcon v-if="technology.icon" :icon="technology.icon" />
               <ShieldCheck v-else-if="technology.name === 'RBAC'" :size="16" :stroke-width="1.75" aria-hidden="true" />
-              <FileSpreadsheet v-else-if="technology.name === 'ExcelJS'" :size="16" :stroke-width="1.75" aria-hidden="true" />
+              <FileSpreadsheet v-else-if="technology.name === 'Excel reporting'" :size="16" :stroke-width="1.75" aria-hidden="true" />
               <Workflow v-else :size="16" :stroke-width="1.75" aria-hidden="true" />
               {{ technology.name }}
             </span>
@@ -44,23 +45,24 @@
 
 <script setup lang="ts">
 import { FileSpreadsheet, ShieldCheck, Store, Workflow } from '@lucide/vue'
-import { siDigitalocean, siDocker, siGithubactions, siNestjs, siPostgresql } from 'simple-icons'
+import { siDocker, siGithubactions, siNestjs, siPostgresql, siPrisma, siSupabase, siTelegram } from 'simple-icons'
 import BrandIcon from '@/components/BrandIcon.vue'
 
 const responsibilities = [
-  'Developed recruitment functionality for the HR Management System.',
-  'Implemented candidate management and interview scheduling.',
-  'Worked on role-based access control and API security.',
-  'Implemented recruitment analytics and Excel export.',
-  'Used DigitalOcean Droplets for infrastructure and GitHub Actions to automate CI/CD workflows.'
+  'Integrated a Telegram Bot and Mini App so candidates could browse vacancies, apply, and upload CVs.',
+  'Developed recruitment workflows for candidate tracking, interviews, evaluations, and hiring decisions, with role-based permissions and workflow validation.',
+  'Built NestJS APIs with Prisma and PostgreSQL, Supabase CV storage, and Excel reporting for the HR dashboard.',
+  'Supported staging and production deployment on a Linux VPS using Docker, GitHub Actions, Nginx, and Cloudflare.'
 ]
 const technologies = [
   { name: 'NestJS', icon: siNestjs },
   { name: 'PostgreSQL', icon: siPostgresql },
+  { name: 'Prisma', icon: siPrisma },
+  { name: 'Supabase', icon: siSupabase },
+  { name: 'Telegram', icon: siTelegram },
   { name: 'RBAC', icon: null },
   { name: 'Docker', icon: siDocker },
-  { name: 'ExcelJS', icon: null },
-  { name: 'DigitalOcean Droplet', icon: siDigitalocean },
+  { name: 'Excel reporting', icon: null },
   { name: 'GitHub Actions', icon: siGithubactions }
 ]
 </script>
