@@ -1,18 +1,19 @@
 :root {
-  --background: #FFFFFF;
+  --background: #FBFBFA;
   --color-surface: #FFFFFF;
-  --text-primary: #171717;
-  --text-secondary: #666666;
+  --text-primary: #1A1D21;
+  --text-secondary: #5B616B;
   --text-tertiary: #6E6E6E;
   --text-inverse: #FFFFFF;
-  --color-border: #E5E5E5;
+  --color-border: #E3E5E8;
   --color-primary: #171717;
   --color-primary-hover: #333333;
+  --color-signal: #2B59C3;
   --color-soft-accent: #F7F7F5;
   --color-status: #15803D;
   --color-status-soft: #F0FDF4;
-  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-serif: "Lora", Georgia, "Times New Roman", serif;
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "IBM Plex Sans Condensed", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
 }
 

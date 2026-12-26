@@ -23,7 +23,7 @@
           <div class="mt-5 flex flex-wrap gap-2">
             <span v-for="technology in project.technologies" :key="technology.name"
               class="inline-flex items-center gap-2 rounded-sm border border-color-border px-3 py-1.5 font-mono text-xs text-text-secondary">
-              <BrandIcon v-if="technology.icon" :icon="technology.icon" />
+              <BrandIcon v-if="technology.icon" :icon="technology.icon" colored />
               <span>{{ technology.name }}</span>
             </span>
           </div>
@@ -33,6 +33,7 @@
               <span>{{ feature }}</span>
             </li>
           </ul>
+          <RouterLink :to="`/projects/${project.slug}`" class="mt-7 inline-flex items-center gap-2 text-sm font-semibold underline underline-offset-4" style="color: var(--color-signal)">View Case Study <span aria-hidden="true">→</span></RouterLink>
         </div>
       </article>
     </div>
@@ -57,6 +58,7 @@ import jobPortalPreview from '@/assets/illustrations/job-portal-preview.svg'
 
 const projects = [
   {
+    slug: 'classroomcast',
     name: 'ClassroomCast',
     image: classroomCastPreview,
     description: 'A real-time classroom platform for live communication, class management, and interactive learning.',
@@ -71,12 +73,12 @@ const projects = [
     features: [
       'Real-time communication using LiveKit and WebRTC.',
       'Classroom and room management.',
-      'Recording and session history.',
       'Backend API and authentication.',
       'Containerized deployment.'
     ]
   },
   {
+    slug: 'hr-management-system',
     name: 'HR Management System',
     image: hrManagementPreview,
     description: 'An HR management system focused on recruitment workflows, candidate management, and interview coordination.',
@@ -96,6 +98,7 @@ const projects = [
     ]
   },
   {
+    slug: 'job-portal',
     name: 'Job Portal',
     image: jobPortalPreview,
     description: 'A job matching platform connecting candidates and employers through job posting, applications, and recruitment workflows.',

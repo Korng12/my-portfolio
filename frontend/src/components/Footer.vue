@@ -4,10 +4,10 @@
       <div class="grid gap-10 md:grid-cols-2 md:items-end">
         <div>
           <BrandWordmark />
-          <p class="mt-2 text-sm text-text-secondary">Backend &amp; Infrastructure Engineer</p>
+          <p class="mt-2 text-sm text-text-secondary">Full-Stack Developer</p>
           <AvailabilityBadge class="mt-5" />
           <p class="mt-3 max-w-[420px] text-sm leading-6 text-text-secondary">
-            Available for backend and infrastructure roles. The fastest way to reach me is
+            Available for internship and junior developer roles. The fastest way to reach me is
             <a href="mailto:chanthamengkong@gmail.com" class="font-medium text-text-primary underline underline-offset-4 hover:text-accent-hover">email</a>.
           </p>
         </div>

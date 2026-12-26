@@ -1,14 +1,16 @@
 <template>
   <section id="home" class="mx-auto max-w-[1400px] px-5 py-16 md:px-8 md:py-20 lg:px-12 lg:py-24">
-    <div class="grid items-center gap-12 lg:grid-cols-[1.2fr_0.8fr] lg:gap-16">
+    <div class="grid items-center gap-12 lg:grid-cols-2 lg:gap-12">
       <div class="max-w-[760px]">
         <AvailabilityBadge class="mb-6" />
-        <p class="mb-6 font-mono text-xs font-semibold uppercase tracking-[0.18em] text-text-secondary">Backend &amp; Infrastructure Engineer</p>
+        
         <h1 class="font-serif text-[3.25rem] font-semibold leading-[1.04] tracking-[-0.045em] sm:text-[4.25rem] xl:text-[5rem]">
-          Building reliable systems in the real world.
+          Mengkong Chantha
         </h1>
-        <p class="mt-7 max-w-[610px] text-lg leading-8 text-text-secondary">
-          I design, build, and operate web applications with a focus on backend architecture, infrastructure, and real-world reliability.
+        <p class="mt-5 font-serif text-2xl font-semibold text-text-primary">Full-Stack Developer</p>
+        <p class="mt-1 text-base text-text-secondary">Interested in system architecture and infrastructure.</p>
+        <p class="mt-6 max-w-[560px] text-lg leading-8 text-text-secondary">
+          I build web applications across the frontend and backend, with particular interest in how APIs, databases, and infrastructure work together.
         </p>
         <div class="mt-8 flex flex-wrap gap-3">
           <a href="#projects" class="rounded-[4px] bg-accent px-6 py-3.5 text-sm font-semibold text-text-inverse transition-colors hover:bg-accent-hover">View Projects</a>

@@ -1,7 +1,7 @@
 <template>
-  <figure class="w-full lg:pl-4">
+  <figure class="w-full">
     <figcaption class="font-mono text-[11px] font-medium uppercase tracking-[0.16em] text-text-secondary">
-      Systems / Application architecture
+      Application architecture · illustrative
     </figcaption>
 
     <svg
@@ -43,20 +43,25 @@
         <path class="architecture-route route-storage" pathLength="1" d="M290 232V270H491V306" />
       </g>
 
-      <g class="architecture-packets" style="fill: var(--text-primary)" aria-hidden="true">
-        <circle r="3">
+      <g class="architecture-packets" style="fill: var(--color-signal)" aria-hidden="true">
+        <circle r="3" visibility="hidden">
+          <set attributeName="visibility" to="visible" begin="0.3s" fill="freeze" />
           <animateMotion dur="3.2s" begin="0.3s" repeatCount="indefinite" path="M198 70H382" />
         </circle>
-        <circle r="3">
+        <circle r="3" visibility="hidden">
+          <set attributeName="visibility" to="visible" begin="1.4s" fill="freeze" />
           <animateMotion dur="3.6s" begin="1.4s" repeatCount="indefinite" path="M466 102V132H290V160" />
         </circle>
-        <circle r="3">
+        <circle r="3" visibility="hidden">
+          <set attributeName="visibility" to="visible" begin="2s" fill="freeze" />
           <animateMotion dur="4.1s" begin="2s" repeatCount="indefinite" path="M290 232V270H89V306" />
         </circle>
-        <circle r="3">
+        <circle r="3" visibility="hidden">
+          <set attributeName="visibility" to="visible" begin="2.8s" fill="freeze" />
           <animateMotion dur="3.8s" begin="2.8s" repeatCount="indefinite" path="M290 232V306" />
         </circle>
-        <circle r="3">
+        <circle r="3" visibility="hidden">
+          <set attributeName="visibility" to="visible" begin="3.4s" fill="freeze" />
           <animateMotion dur="4.4s" begin="3.4s" repeatCount="indefinite" path="M290 232V270H491V306" />
         </circle>
       </g>
@@ -188,7 +193,7 @@
 .mobile-node-label {
   margin-top: 3px;
   color: var(--text-primary);
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
 }
 
@@ -325,14 +330,14 @@
 
 .node-label {
   fill: var(--text-primary);
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
 }
 
 .node-detail {
   fill: var(--text-secondary);
   font-family: var(--font-mono) !important;
-  font-size: 10.5px;
+  font-size: 12px;
 }
 
 .node-icon {

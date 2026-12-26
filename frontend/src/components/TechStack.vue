@@ -15,7 +15,7 @@
               class="inline-flex items-center gap-2 rounded-sm border border-color-border bg-surface px-3 py-2 text-sm text-text-secondary"
               :aria-label="technology.name"
             >
-              <BrandIcon v-if="technology.icon" :icon="technology.icon" />
+              <BrandIcon v-if="technology.icon" :icon="technology.icon" colored />
               <CloudCog v-else :size="16" :stroke-width="1.75" class="shrink-0 text-text-secondary" aria-hidden="true" />
               <span>{{ technology.name }}</span>
             </span>

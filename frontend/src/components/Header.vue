@@ -80,4 +80,9 @@ function closeMenu() {
 .nav-link-active::after {
   right: 0;
 }
+@media (prefers-reduced-motion: reduce) {
+  .nav-link::after {
+    transition: none;
+  }
+}
 </style>
