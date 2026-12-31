@@ -9,6 +9,7 @@
           <div>
             <h3 class="font-serif text-[30px] font-semibold leading-[1.12] tracking-[-0.025em]">Full-Stack Developer Intern</h3>
             <p class="mt-2 text-lg font-medium text-text-primary">Ancle Hai</p>
+            <p class="mt-1 text-sm text-text-secondary">HR Management System · Recruitment Platform</p>
           </div>
           <p class="shrink-0 text-sm text-text-secondary sm:pt-2">July 2026 – October 2026</p>
         </div>
@@ -32,9 +33,9 @@ import BrandIcon from '@/components/BrandIcon.vue'
 
 const responsibilities = [
   'Integrated a Telegram Bot and Mini App for vacancies, applications, and CV uploads.',
-  'Developed candidate tracking and hiring workflows with role-based permissions and validation.',
-  'Built APIs, integrated CV storage, and implemented Excel reporting for the HR dashboard.',
-  'Supported staging and production deployment on a Linux VPS.'
+  'Developed candidate tracking, interview, evaluation, and hiring workflows with role-based permissions.',
+  'Built NestJS APIs with Prisma and PostgreSQL, integrated Supabase CV storage, and implemented Excel reporting.',
+  'Supported staging and production on a Linux VPS using Docker, GitHub Actions, Nginx, and Cloudflare.'
 ]
 const technologies = [
   { name: 'NestJS', icon: siNestjs },

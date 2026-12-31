@@ -20,7 +20,7 @@
         <h3 class="font-serif text-2xl font-semibold">Languages</h3>
         <div class="mt-5 grid gap-6 sm:grid-cols-2">
           <div class="flex items-baseline justify-between border-b border-color-border pb-3"><span class="font-serif text-xl font-semibold">Khmer</span><span class="text-sm text-text-secondary">Native</span></div>
-          <div class="flex items-baseline justify-between border-b border-color-border pb-3"><span class="font-serif text-xl font-semibold">English</span><span class="text-sm text-text-secondary">Fluent</span></div>
+          <div class="flex items-baseline justify-between border-b border-color-border pb-3"><span class="font-serif text-xl font-semibold">English</span><span class="text-sm text-text-secondary">Intermediate</span></div>
         </div>
       </div>
     </div>

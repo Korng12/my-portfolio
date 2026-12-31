@@ -19,6 +19,7 @@
 
         <div>
           <h3 class="font-serif text-[32px] font-semibold leading-[1.12] tracking-[-0.025em]">{{ project.name }}</h3>
+          <p class="mt-2 text-sm font-medium text-text-primary">{{ project.role }}</p>
           <p class="mt-4 max-w-[580px] text-base leading-7 text-text-secondary">{{ project.description }}</p>
           <div class="mt-5 flex flex-wrap gap-2">
             <span v-for="technology in project.technologies" :key="technology.name"
@@ -49,6 +50,7 @@ import {
   siPrisma,
   siReact,
   siRedis,
+  siTypeorm,
   siVuedotjs
 } from 'simple-icons'
 import BrandIcon from '@/components/BrandIcon.vue'
@@ -60,8 +62,9 @@ const projects = [
   {
     slug: 'classroomcast',
     name: 'ClassroomCast',
+    role: 'Team project · DevOps & Infrastructure Engineer',
     image: classroomCastPreview,
-    description: 'A real-time classroom platform for live communication, class management, and interactive learning.',
+    description: 'A real-time classroom platform combining live communication with local network management.',
     technologies: [
       { name: 'NestJS', icon: siNestjs },
       { name: 'React', icon: siReact },
@@ -71,15 +74,15 @@ const projects = [
       { name: 'Docker', icon: siDocker }
     ],
     features: [
-      'Real-time communication using LiveKit and WebRTC.',
-      'Classroom and room management.',
-      'Backend API and authentication.',
-      'Containerized deployment.'
+      'Set up Docker Compose services for development.',
+      'Configured self-hosted LiveKit and HTTPS for cross-device broadcasting.',
+      'Tested DNS filtering and worked on network restriction workflows.'
     ]
   },
   {
     slug: 'hr-management-system',
     name: 'HR Management System',
+    role: 'Internship project · Full-Stack Developer',
     image: hrManagementPreview,
     description: 'An HR management system focused on recruitment workflows, candidate management, and interview coordination.',
     technologies: [
@@ -100,18 +103,19 @@ const projects = [
   {
     slug: 'job-portal',
     name: 'Job Portal',
+    role: 'Academic team project · Full-Stack Developer',
     image: jobPortalPreview,
     description: 'A job matching platform connecting candidates and employers through job posting, applications, and recruitment workflows.',
     technologies: [
       { name: 'NestJS', icon: siNestjs },
       { name: 'Vue.js', icon: siVuedotjs },
+      { name: 'TypeORM', icon: siTypeorm },
       { name: 'PostgreSQL', icon: siPostgresql }
     ],
     features: [
-      'Job posting and management.',
-      'Candidate and employer management.',
-      'Application workflow.',
-      'Application status tracking.'
+      'Built student and employer profiles with administrator verification.',
+      'Developed email-based account recovery.',
+      'Built job interfaces and saved-job retrieval.'
     ]
   }
 ]

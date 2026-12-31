@@ -17,7 +17,7 @@
             <BrandIcon :icon="siGithub" />
             GitHub
           </a>
-          <a href="https://www.linkedin.com/in/meng-kong-chan-tha-5aa68436b/" target="_blank" rel="noreferrer" aria-label="LinkedIn profile"
+          <a href="https://www.linkedin.com/in/chantha-mengkong/" target="_blank" rel="noreferrer" aria-label="LinkedIn profile"
             class="inline-flex items-center gap-2 text-sm transition-colors hover:text-accent">
             <BriefcaseBusiness :size="16" :stroke-width="1.75" aria-hidden="true" />
             LinkedIn

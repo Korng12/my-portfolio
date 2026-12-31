@@ -23,9 +23,9 @@ export const projects: Project[] = [
     overview: 'ClassroomCast is a platform for classroom broadcasting and network management. Teachers and students use it across devices on a local network.',
     context: 'The project needed a development environment that brought the application, database, and media services together. The team also needed to test classroom broadcasting from devices other than the development machine.',
     contributions: [
-      'I set up the team’s development environment with Docker Compose.',
+      'I set up the team’s development environment with Docker Compose, bringing database, cache, and media services together.',
       'I configured self-hosted LiveKit and HTTPS access for cross-device testing.',
-      'I deployed and tested standalone DNS filtering infrastructure.'
+      'I deployed and tested AdGuard Home for DNS-based filtering and worked on workflows to apply and verify network restrictions.'
     ],
     stories: [{
       title: 'Making media available on the local network',
